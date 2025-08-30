@@ -1,0 +1,4 @@
+:root{--bg:#0f0f10;--fg:#e9d7a7;--accent:#d09136}
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:#0a0a0b}
+body{display:flex;align-items:center;justify-content:center}
+#game{image-rendering: pixelated; background: #1b1b1d; border: 2px solid #333; box-shadow: 0 10px 30px rgba(0,0,0,.6)}
